@@ -1,0 +1,14 @@
+{
+  "name": "studio-dispatch",
+  "displayName": "Studio Dispatch",
+  "version": "0.1.0",
+  "description": "Rehearse parallel tasks and review gates without calling a model.",
+  "pages": [
+    {
+      "id": "board",
+      "place": "project",
+      "file": "index.html",
+      "title": "Studio Dispatch"
+    }
+  ]
+}

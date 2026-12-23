@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Studio Dispatch · 调度沙盘</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1160px;padding:4vw;color:#edf3f6;background:#10171f;font:15px/1.65 system-ui,sans-serif}
+header,nav{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+strong{letter-spacing:2px}small,p{color:#a7b8ca}em{font-style:normal;color:#8de5c8}
+h1{font-size:clamp(23px,4vw,40px);margin:32px 0 4px}p{margin:0 0 20px}
+main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,218px),1fr));gap:14px;margin:22px 0}
+article,section{background:#192431;padding:20px;border:1px solid #304055;border-radius:16px}
+article[data-state="待验收"]{border-color:#ffbf72}article[data-state="执行中"]{border-color:#76c6fc}
+button{font:inherit;background:#27394b;color:white;border:none;border-radius:9px;padding:9px 14px;cursor:pointer}
+button.primary{background:#8de5c8;color:#132c27;font-weight:650}button:disabled{opacity:.45;cursor:default}
+button:hover{filter:brightness(1.17)}article button{margin:5px 6px 0 0}h3{margin:14px 0 4px}
+li{padding:3px;color:#c7d5e4}ol{max-height:200px;overflow:auto}footer{margin:18px 0;color:#92a9bc}
+</style>
+<header><strong>◈ STUDIO DISPATCH</strong><em>交互演示 · 无模型调用</em></header>
+<h1>照片转拼豆图纸</h1>
+<p>你负责验收。推进一步运行一轮模拟，只有通过的任务才能解锁后续工作。</p>
+<nav><span id="progress"></span><div><button id="reset">重新演示</button> <button id="next" class="primary">推进一步 →</button></div></nav>
+<main></main><section><strong>调度记录</strong><ol reversed aria-live="polite"></ol></section>
+<footer>纯本地演练 · 示例结果预先编写 · 刷新后重置</footer>
+<script src="board.js"></script></html>
